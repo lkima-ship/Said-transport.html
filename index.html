@@ -1,131 +1,47 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101c30">
-  <meta name="description" content="Said Transport : déménagement, livraison et transport de meubles en Seine-Saint-Denis et Île-de-France.">
-  <title>Said Transport | Déménagement & Livraison en Île-de-France</title>
-
-  <style>
-    :root {
-      --navy: #101c30;
-      --orange: #ffad42;
-      --text: #192a40;
-      --muted: #64748b;
-      --bg: #f5f7fb;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      font-family: system-ui, 'Segoe UI', Arial, sans-serif;
-      color: var(--text);
-      background: var(--bg);
-    }
-
-    a { text-decoration: none; }
-    button, input, select, textarea { font: inherit; }
-    button { cursor: pointer; }
-
-    .wrap {
-      width: min(1160px, calc(100% - 36px));
-      margin: auto;
-    }
-
-    .top {
-      background: #0b1424;
-      color: #dce6f1;
-      font-size: 12px;
-      padding: 9px 0;
-    }
-
-    .top .wrap {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .top a { color: inherit; }
-
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(16, 28, 48, .97);
-      backdrop-filter: blur(12px);
-      box-shadow: 0 8px 25px #0002;
-    }
-
-    .header .wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      min-height: 76px;
-      gap: 16px;
-    }
-
-    .logo {
-      font-size: 22px;
-      font-weight: 900;
-      color: white;
-      letter-spacing: -.8px;
-    }
-
-    .logo span { color: var(--orange); }
-
-    .links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-    }
-
-    .links a {
-      color: #e8eef6;
-      font-weight: 600;
-      font-size: 14px;
-    }
-
-    .links a:hover { color: var(--orange); }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: var(--orange);
-      color: #172337;
-      border: 0;
-      border-radius: 11px;
-      padding: 14px 22px;
-      font-weight: 800;
-      transition: transform .2s, background .2s;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-      background: #ffc36e;
-    }
-
-    .btn.outline {
-      background: transparent;
-      border: 1px solid #ffffff80;
-      color: white;
-    }
-
-    .menu {
-      display: none;
-      border: 1px solid #ffffff55;
-      background: none;
-      color: white;
-      border-radius: 9px;
-      padding: 9px 13px;
-      font-size: 23px;
-    }
-
-    .hero {
-      background:
-        linear-gradient(90deg, #0b1728f2 0%, #11243
+    <meta charset="UTF-8">
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0a0a0f">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="NutriBlitz">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="NutriBlitz Pro">
+    <link rel="apple-touch-icon" href="https://placehold.co/192x192/0a0a0f/4f8cff?text=NB">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NutriBlitz — Master Premium Athlete Plan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            900: '#0a0a0f',
+                            800: '#12121a',
+                            700: '#1a1a2e',
+                            600: '#22223a',
+                        },
+                        accent: {
+                            blue: '#4f8cff',
+                            purple: '#a855f7',
+                            green: '#34d399',
+                            orange: '#fb923c',
+                            pink: '#f472b6',
+                            cyan: '#22d3ee',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
