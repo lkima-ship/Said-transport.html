@@ -2,52 +2,130 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Said Transport - Déménagement, Transport & Livraison</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c30">
+  <meta name="description" content="Said Transport : déménagement, livraison et transport de meubles en Seine-Saint-Denis et Île-de-France.">
+  <title>Said Transport | Déménagement & Livraison en Île-de-France</title>
+
   <style>
-    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; line-height: 1.6; color: #333; }
-    .navbar { background: #1a5f7a; padding: 15px; text-align: center; }
-    .navbar a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
-    .hero {
-      background: url('https://static.prod-images.emergentagent.com/jobs/cd4735aa-3456-44a6-b8b6-99410001293e/images/02756b39293b1051afd53d9da4fc11daa96265a2fbc6a70ba2e5a0dc34abba1a.jpeg') no-repeat center center/cover;
-      height: 70vh;
+    :root {
+      --navy: #101c30;
+      --orange: #ffad42;
+      --text: #192a40;
+      --muted: #64748b;
+      --bg: #f5f7fb;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, 'Segoe UI', Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    a { text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+
+    .wrap {
+      width: min(1160px, calc(100% - 36px));
+      margin: auto;
+    }
+
+    .top {
+      background: #0b1424;
+      color: #dce6f1;
+      font-size: 12px;
+      padding: 9px 0;
+    }
+
+    .top .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .top a { color: inherit; }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(16, 28, 48, .97);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 25px #0002;
+    }
+
+    .header .wrap {
       display: flex;
       align-items: center;
-      justify-content: center;
-      color: white;
-      text-align: center;
-      position: relative;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 16px;
     }
-    .hero::before { content: ''; position: absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.4); }
-    .hero-content { position: relative; z-index: 2; padding: 20px; }
-    .hero h1 { font-size: 3.5rem; margin: 0; }
-    .hero p { font-size: 1.6rem; margin: 10px 0 30px; }
-    .cta-phone { background: #28a745; color: white; padding: 15px 35px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 1.3rem; display: inline-flex; align-items: center; gap: 10px; }
-    .info-bar { background: #1a5f7a; color: white; padding: 15px; text-align: center; font-weight: bold; }
-  </style>
-</head>
-<body>
-  <nav class="navbar">
-    <a href="index.html">Accueil</a>
-    <a href="services.html">Services</a>
-    <a href="galerie.html">Galerie</a>
-    <a href="contact.html">Contact</a>
-  </nav>
 
-  <div class="info-bar">📍 Intervention Rapide dans le 93 et toute l'Île-de-France</div>
+    .logo {
+      font-size: 22px;
+      font-weight: 900;
+      color: white;
+      letter-spacing: -.8px;
+    }
 
-  <header class="hero">
-    <div class="hero-content">
-      <h1>SAID TRANSPORT</h1>
-      <p>Votre partenaire confiance pour vos déménagements et livraisons</p>
-      <a href="contact.html" class="cta-phone"><i class="fas fa-phone"></i> Contact Direct</a>
-    </div>
-  </header>
+    .logo span { color: var(--orange); }
 
-  <footer style="background:#f8f9fa; padding:40px 20px; text-align:center; border-top: 1px solid #ddd;">
-    <p>✉️ mside243@gmail.com | 📞 06 06 98 84 17</p>
-    <p>© 2026 Said Transport - Propulsé par Saidi Web</p>
-  </footer>
-</body>
-</html>
+    .links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .links a {
+      color: #e8eef6;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .links a:hover { color: var(--orange); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--orange);
+      color: #172337;
+      border: 0;
+      border-radius: 11px;
+      padding: 14px 22px;
+      font-weight: 800;
+      transition: transform .2s, background .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: #ffc36e;
+    }
+
+    .btn.outline {
+      background: transparent;
+      border: 1px solid #ffffff80;
+      color: white;
+    }
+
+    .menu {
+      display: none;
+      border: 1px solid #ffffff55;
+      background: none;
+      color: white;
+      border-radius: 9px;
+      padding: 9px 13px;
+      font-size: 23px;
+    }
+
+    .hero {
+      background:
+        linear-gradient(90deg, #0b1728f2 0%, #11243
